@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>getElementById Example</title>
+</head>
+<body>
+    <h1 id="header">Hello, World!</h1>
+    <button onclick="changeText()">Click Me</button>
+
+    <script>
+        function changeText() {
+            const headerElement = document.getElementById("header");
+            headerElement.textContent = "You clicked the button!";
+            headerElement.style.color = "blue";
+        }
+    </script>
+</body>
+</html>
